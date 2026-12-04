@@ -28,15 +28,7 @@ I'm currently improving my programming and problem-solving skills through hands-
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bharathikannan-p-45957a232)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharathikannan363)
-
-[![Unstop](https://img.shields.io/badge/Unstop-Profile-3B82F6?style=for-the-badge)](https://unstop.com/u/bharathi7190)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Bharathikannan007/)
-
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bharathibala363@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bharathikannan-p-45957a232) [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Bharathikannan363) [![Unstop](https://img.shields.io/badge/Unstop-Profile-3B82F6?style=flat-square)](https://unstop.com/u/bharathi7190) [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Bharathikannan007/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bharathibala363@gmail.com)
 
 ---
 
