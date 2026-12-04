@@ -1,9 +1,8 @@
 # Hi, I'm Bharathi Kannan 👋
 
-🎓 B.Tech Information Technology Student at College of Engineering, Guindy (CEG), Anna University.
+🎓 B.Tech Information Technology Student at College of Engineering Guindy , Anna University.
 
 I'm interested in backend development, databases, and cybersecurity. I enjoy exploring how software works, learning new technologies, and solving programming problems.
-
 I'm currently improving my programming and problem-solving skills through hands-on practice and personal projects. My goal is to build a strong foundation in software development and cybersecurity.
 
 ## 🛠️ Technologies I'm Learning
@@ -32,4 +31,3 @@ I'm currently improving my programming and problem-solving skills through hands-
 
 ---
 
-*Learning step by step. Building one project at a time.*
