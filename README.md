@@ -26,10 +26,10 @@ I'm interested in backend development, databases, and cybersecurity. I enjoy lea
 
 ## 📫 Connect With Me
 
-- [LinkedIn](https://linkedin.com/in/bharathikannan-p-45957a232)
-- [GitHub](https://github.com/Bharathikannan363)
-- [Unstop](https://unstop.com/u/bharathi7190)
-- [LeetCode](https://leetcode.com/u/Bharathikannan007/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bharathikannan-p-45957a232)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharathikannan363)
+[![Unstop](https://img.shields.io/badge/Unstop-Profile-3B82F6?style=for-the-badge&logoColor=white)](https://unstop.com/u/bharathi7190)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Bharathikannan007/)
 
 ---
 
