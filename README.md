@@ -27,7 +27,11 @@ I'm currently improving my programming and problem-solving skills through hands-
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bharathikannan-p-45957a232) [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharathikannan363) [![Unstop](https://img.shields.io/badge/Unstop-Profile-3B82F6?style=for-the-badge)](https://unstop.com/u/bharathi7190) [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Bharathikannan007/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bharathibala363@gmail.com)
+<a href="https://linkedin.com/in/bharathikannan-p-45957a232"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" /></a>&nbsp;&nbsp;
+<a href="https://github.com/Bharathikannan363"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" height="28" /></a>&nbsp;&nbsp;
+<a href="https://unstop.com/u/bharathi7190"><img src="https://img.shields.io/badge/Unstop-Profile-3B82F6?style=for-the-badge" height="28" /></a>&nbsp;&nbsp;
+<a href="https://leetcode.com/u/Bharathikannan007/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="28" /></a>&nbsp;&nbsp;
+<a href="mailto:bharathibala363@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" /></a>
 
 ---
 
