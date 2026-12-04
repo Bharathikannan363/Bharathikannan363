@@ -24,13 +24,6 @@ I'm interested in backend development, databases, and cybersecurity. I enjoy lea
 - NASSCOM / Skill India – Network Security Engineer
 - Diploma in Computer Application – Apollo Computer Education
 
-## 🎯 Currently Focusing On
-
-- Improving Java and DSA problem-solving
-- Learning Django and backend development
-- Building practical projects
-- Understanding cybersecurity fundamentals
-
 ## 📫 Connect With Me
 
 - [LinkedIn](https://linkedin.com/in/bharathikannan-p-45957a232)
