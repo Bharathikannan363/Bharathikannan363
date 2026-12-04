@@ -10,21 +10,13 @@ I'm interested in **backend development, databases, and cybersecurity**. I enjoy
 
 ### 🧰 My Tech Stack
 
-**Languages**  
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.cppreference.com/w/c)
+**Languages & Development**
 
-**Web & Database**  
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)](https://www.djangoproject.com/)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.w3schools.com/sql/)
+![Tech icons](https://skillicons.dev/icons?i=java,python,c,html,css,django)
 
-**Exploring**  
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
-[![Networking](https://img.shields.io/badge/Networking-0078D4?style=flat-square&logo=cisco&logoColor=white)](https://www.cisco.com/)
-[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-222222?style=flat-square&logo=kalilinux&logoColor=white)](https://www.kali.org/)
+**Database & Tools**
+
+![Database and tools icons](https://skillicons.dev/icons?i=mysql,linux,kali)
 
 ---
 
